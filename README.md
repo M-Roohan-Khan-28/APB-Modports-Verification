@@ -51,8 +51,8 @@ come from the [raw simulator VCD](reports/technical-completion-2026-11-07/passin
 The sibling JSON files record VCD hash, 1 ps timebase and exact crops.
 [Verification plan](docs/verification_plan.md) states the bounded contract.
 
-Installed Starter edition did not execute the probed randomization,
-covergroups, SVA, or UVM flows. Those remain blocked/NOT RUN; portable check
+The historical Starter probe did not execute the probed randomization,
+covergroups, SVA, or UVM flows. The later [merged deterministic UVM/SVA adapter](docs/UVM_ADAPTER.md) did execute; functional coverage and constrained randomization remain NOT RUN; portable check
 counts do not establish coverage closure or full APB compliance. Synthesis,
 timing, FPGA, and hardware were not run.
 
@@ -64,5 +64,4 @@ Source commit: `df8d6f66898a08df75cd2071ddac7bbba9ba9b16`. Source path: `project
 
 ## Next engineering work
 
-This is a four-word APB lab, not a complete peripheral subsystem. A separate
-future milestone can add licensed UVM/coverage or hardware-target evidence.
+This remains a four-word APB lab. Deterministic UVM/SVA is completed in the separate adapter above; licensed functional coverage, constrained randomization and hardware-target evidence remain optional future work.
